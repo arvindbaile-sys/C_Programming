@@ -14,5 +14,7 @@ int main()
 {
     int Arr[5] = {11,21,51,101,111};
 
+    Diplay(Arr);
+
     return EXIT_SUCCESS;
 }
