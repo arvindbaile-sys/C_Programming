@@ -14,5 +14,7 @@ int main()
 {
     int Brr[7] = {11,21,51,101,111,121,151};
 
+    Display(Brr,7);
+    
     return EXIT_SUCCESS;
 }
