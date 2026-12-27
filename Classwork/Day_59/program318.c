@@ -1,13 +1,13 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-void Display(int ptr[], int iLength)
+void Display(int ptr[])
 {
     int iCnt = 0;
 
-    for(iCnt = 0; iCnt < iLength; iCnt ++)
+    for(iCnt = 0; iCnt < 7; iCnt ++)
     {
-        printf("%d\n",Arr[iCnt]);
+        printf("%d\n", *(ptr + iCnt));
     }
 }
 int main()
